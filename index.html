@@ -1,10 +1,10 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Hassam Butt · Game developer & computer vision engineer</title>
+<title>Hassam Butt | Game Developer · Computer Vision Engineer · Data Analyst/Engineer</title>
 <meta name="theme-color" content="#f8f9f4">
 <meta name="description" content="I build games you control with your body. Explore Impulse, my punch recognition model and my work in computer vision, data and software.">
-<meta property="og:title" content="Hassam Butt · Portfolio Island">
+<meta property="og:title" content="Hassam Butt | Game Developer · Computer Vision Engineer · Data Analyst/Engineer">
 <meta property="og:type" content="website"><meta property="og:description" content="Explore six projects and experiences on a 3D island. Try rhythm boxing, see how a punch is recognised and explore my CV.">
 <meta property="og:image" content="https://hasaambuttt-a11y.github.io/My-3D-Space-Portfolio/island.jpg">
 <meta property="og:image:alt" content="Hassam’s portfolio island with an arcade, boxing ring and CT scanner">
@@ -28,13 +28,22 @@ footer{padding:22px 0;gap:14px;font-size:13px;color:#486270}footer button{text-d
 @media(max-width:540px){.navcv{display:none}.route strong{font-size:14px}.route small{font-size:12px}.route{gap:7px}.routes{row-gap:19px}header{padding:14px 0}.hero{gap:19px}.preview img{aspect-ratio:1.65}footer{padding:16px 0 24px}.top a{font-size:13px}}
 @media(max-width:370px){.routes{grid-template-columns:1fr}.actions a{font-size:13px}.contact{font-size:12px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
-</style></head>
+header{display:grid;grid-template-columns:1fr auto;gap:0 18px}
+header nav{grid-area:1/2/3/3}.logo{grid-area:1/1;position:relative;padding-left:54px;line-height:1.15;width:fit-content}.logo svg{position:absolute;left:0;top:2px}
+.roles{grid-area:2/1;padding:4px 0 0 54px;font-size:13px;font-weight:600;color:#376050;line-height:1.4}
+@media(max-width:900px){.navcv{display:none}.logo{padding-left:44px;min-height:34px}.logo svg{top:0}.roles{padding:10px 0 0;grid-area:2/1/3/3;font-size:13px}header nav{grid-area:1/2}}
+@media(max-width:490px){.roles{font-size:12px;text-wrap:balance;max-width:100%}}
+
+.roles,.cvroles{display:flex;flex-wrap:wrap;column-gap:15px;overflow:hidden}
+.roles span,.cvroles span{white-space:nowrap;position:relative}
+.roles span+span::before,.cvroles span+span::before{position:absolute;left:-10px;content:'·'}
+.roles{padding-left:0;margin-left:54px}@media(max-width:900px){.roles{margin-left:0}}</style></head>
 <body><main>
-<header><a class="logo" href="./"><svg viewBox="0 0 36 36" aria-hidden="true"><rect x="5" y="10" width="26" height="19" rx="8" fill="#fffefa"/><rect x="8" y="14" width="20" height="11" rx="5" fill="#102d43"/><path stroke="#5ef7ed" stroke-width="2.5" stroke-linecap="round" d="M14 18v3m8-3v3"/><path d="M18 10V6" stroke="#fffefa" stroke-width="2"/><circle cx="18" cy="6" r="2.5" fill="#ff7245"/></svg> Hassam Butt</a><nav><a class="navcv" href="world.html#campus">Skills & education</a><a class="navcv" href="Hassam-Butt-CV.pdf">View CV</a><a class="contact" href="mailto:hasaambuttt@gmail.com">Get in touch ↗</a></nav></header>
+<header><a class="logo" href="./"><svg viewBox="0 0 36 36" aria-hidden="true"><rect x="5" y="10" width="26" height="19" rx="8" fill="#fffefa"/><rect x="8" y="14" width="20" height="11" rx="5" fill="#102d43"/><path stroke="#5ef7ed" stroke-width="2.5" stroke-linecap="round" d="M14 18v3m8-3v3"/><path d="M18 10V6" stroke="#fffefa" stroke-width="2"/><circle cx="18" cy="6" r="2.5" fill="#ff7245"/></svg> Hassam Butt</a><div class="roles"><span>Game Developer</span><span>Computer Vision Engineer</span><span>Data Analyst/Engineer</span></div><nav><a class="navcv" href="world.html#campus">Skills & education</a><a class="navcv" href="Hassam-Butt-CV.pdf">View CV</a><a class="contact" href="mailto:hasaambuttt@gmail.com">Get in touch ↗</a></nav></header>
 <section class="hero">
 <div class="intro"><div class="eyebrow">Dubai, UAE &nbsp; / &nbsp; Portfolio island</div>
 <h1>I build games you control <em>with your body.</em></h1>
-<p>I’m a game developer and computer vision engineer studying for an MSc in Data Science & AI. I spent over two years building software at Salesflo. My latest project, Impulse, turns a webcam into an arcade controller.</p>
+<p>I’m studying for an MSc in Data Science & AI. I spent over two years building software at Salesflo. My latest project, Impulse, turns a webcam into an arcade controller.</p>
 <div class="actions"><a href="world.html">Explore in 3D <svg viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a><a href="Hassam-Butt-CV.pdf" download>Download CV <svg viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg></a></div></div>
 <a class="preview" href="world.html#quick" aria-label="Play the 30-second island introduction"><img src="island.jpg" width="1600" height="976" alt="A 3D island with an arcade cabinet, boxing glove, medical scanner, globe, office and university"><span>▶ &nbsp; 30-second tour</span></a>
 </section>
