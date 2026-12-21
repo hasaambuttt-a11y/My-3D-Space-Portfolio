@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f8f3">
+<title>Hassam Butt · 3D portfolio</title>
+<meta name="description" content="Explore my motion-controlled arcade game, punch classifier and computer vision projects, or read my one-page CV.">
+<meta property="og:title" content="Hassam Butt · Portfolio Island">
+<meta property="og:description" content="Explore six stops, play a rhythm game and see how my punch classifier works.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="island.jpg">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f8f3;color:#102d43;font:16px/1.5 "Segoe UI",system-ui,sans-serif}
+main{width:min(1170px,91%);margin:auto;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:32px 0;gap:clamp(28px,6vh,80px)}
+header,.row,footer{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header,footer{font-size:14px;font-weight:600}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.03em}
+.logo svg{width:35px;height:35px;background:#102d43;border-radius:12px}
+a,button{color:inherit;text-decoration:none;cursor:pointer;touch-action:manipulation}a:hover,button:hover{text-decoration:underline}
+article{display:grid;grid-template-columns: .87fr 1.38fr;align-items:center;gap:5%}
+img{width:100%;height:auto;display:block;border-radius:24px;box-shadow:0 15px 50px #102d4315}
+h1{font-size:clamp(42px,5.2vw,73px);letter-spacing:-.064em;line-height:1.03;margin:10px 0 17px}
+.label{font:700 12px/1.4 Consolas,monospace;letter-spacing:.12em;text-transform:uppercase;color:#00736b}
+p{color:#3b5363;margin:0;max-width:42ch}
+.row{justify-content:start;margin:24px 0 18px;gap:10px}
+.row a{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 21px;border-radius:30px;background:#102d43;color:white;font-weight:700;font-size:15px;white-space:nowrap}
+.row a+a{background:#dcedeb;color:#102d43}
+.help{font-size:14px;max-width:44ch}button{font:inherit;background:none;padding:0;border:0;text-decoration:underline;color:#006c65;font-weight:700}
+input{width:100%;font:14px system-ui;border:1px solid #648883;padding:9px;border-radius:9px;background:white;margin-top:10px}
+footer{justify-content:start;gap:22px;border-top:1px solid #cddbd9;padding-top:20px}
+.photo{display:block}a:focus-visible,button:focus-visible{outline:3px solid #e87636;outline-offset:4px}
+@media(max-width:850px){
+main{max-width:565px;justify-content:start;gap:26px;padding:22px 0}
+article{display:flex;flex-direction:column-reverse;align-items:stretch;gap:26px}
+img{border-radius:17px}h1{font-size:clamp(36px,9.5vw,52px);margin:8px 0 12px}
+.row{margin:20px 0 16px}.row a{padding:14px 13px;font-size:14px;flex:1}.row a:first-child{flex:1.5}
+.logo{font-size:17px}.label{font-size:11px}footer{margin-top:auto}
+}
+@media(max-width:340px){.row{flex-direction:column;align-items:stretch}footer{gap:14px}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="logo"><svg viewBox="0 0 36 36" aria-hidden="true"><rect x="5" y="10" width="26" height="19" rx="8" fill="#fffefa"/><rect x="8" y="14" width="20" height="11" rx="5" fill="#102d43"/><path stroke="#5ef7ed" stroke-width="2.5" stroke-linecap="round" d="M14 18v3m8-3v3"/><path d="M18 10V6" stroke="#fffefa" stroke-width="2"/><circle cx="18" cy="6" r="2.5" fill="#ff7245"/></svg>Hassam Butt</div><a href="mailto:hasaambuttt@gmail.com">Get in touch ↗</a></header>
+<article>
+<section>
+<div class="label">Dubai, UAE &nbsp; / &nbsp; Interactive CV</div>
+<h1>Portfolio Island</h1>
+<p>Explore six stops from my work in games, computer vision and data. Start at the arcade to play Impulse, then visit the ring to see how my model recognises a punch.</p>
+<div class="row"><a id="play" href="world.html">Explore in 3D <span>→</span></a><a href="Hassam-Butt-CV.pdf">View CV <small>PDF</small></a></div>
+<p class="help" id="help">If the 3D view won’t load, open this page in Chrome or Safari. You can also read the CV without loading the island.</p>
+<input aria-label="Direct 3D link" id="manual" hidden readonly>
+<p class="help" id="status" role="status"></p>
+</section>
+<a class="photo" href="world.html" aria-label="Open Portfolio Island in 3D"><img src="island.jpg" width="1600" height="900" alt="Hassam’s island with the Impulse arcade, a boxing ring, a vision lab, a data studio, Salesflo and a campus"></a>
+</article>
+<footer><a href="https://linkedin.com/in/hassam-butt-b797591b3">LinkedIn ↗</a><a href="https://github.com/hasaambuttt-a11y">GitHub ↗</a><a href="https://instagram.com/projectimpulse.pk">Impulse ↗</a></footer>
+</main>
+<script>
+if(/^https?:$/.test(location.protocol)){
+ const help=document.querySelector('#help'),manual=document.querySelector('#manual'),status=document.querySelector('#status');
+ const direct=document.querySelector('#play').href;
+ help.innerHTML='Opening from WhatsApp? <button type="button">Copy the 3D link</button> and paste it into Chrome or Safari if the island won’t load.';
+ help.querySelector('button').onclick=async function(){
+   try{await navigator.clipboard.writeText(direct);status.textContent='Link copied. Paste it into your browser’s address bar.';manual.hidden=true}
+   catch(e){manual.hidden=false;manual.value=direct;manual.focus();manual.select();manual.setSelectionRange(0,direct.length);status.textContent='Select and copy the link above, then paste it into your browser.'}
+ };
+}
+</script>
+</body></html>
